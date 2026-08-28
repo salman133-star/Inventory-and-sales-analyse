@@ -1,0 +1,6 @@
+Item_ID,Item_Name,Category,Stock_Quantity,Cost_Price,Selling_Price
+101,Paracetamol,Medicine,150,15,20
+102,Cough Syrup,Medicine,80,45,60
+103,Bandages,First Aid,300,5,10
+104,Thermometer,Equipment,25,150,250
+105,Vitamins,Supplements,40,200,350

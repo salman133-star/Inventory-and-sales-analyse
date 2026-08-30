@@ -1,6 +1,6 @@
 import pandas as pd
-df = pd.read_csv('inventory.csv')
-low_stock = df[df['Stock_Quantity'] < 100]
+df = pd.read_csv('inventory.csv') # Read CSV file into a dataframe
+low_stock = df[df['Stock_Quantity'] < 100] # filter items less than 100 quantity
 # print(low_stock)
 df['Total_Revenue'] = df['Stock_Quantity'] * df['Selling_Price']
 # print(df)
